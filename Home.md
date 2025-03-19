@@ -7,7 +7,7 @@ Follow these simple steps to integrate the 2mee.js script onto your website by a
 Insert the following script tag into the `<head>` section of your website's HTML:
 
 ```html
-<script src="https://cdn.2mee.com/2mee.js"></script>
+<script src="https://web.2mee.com/2mee.js" async></script>
 ```
 
 ### Step 2: Verify the Integration
